@@ -12,6 +12,7 @@
         <project.finalName>${project.artifactId}-${project.version}</project.finalName>
         <project.build.bootstrap>bootstrap</project.build.bootstrap>
         <dataease.version>1.18.16</dataease.version>
+        <lombok.version>1.18.30</lombok.version>
     </properties>
 
     <name>dataease</name>
